@@ -10,3 +10,11 @@ https://dzone.com/articles/creating-a-rest-api-with-java-and-spring
 
     https://dzone.com/articles/creating-a-rest-web-service-with-java-and-spring-p
 
+
+
+Lambda Java 8
+
+https://dzone.com/articles/lambda-expression-in-java8
+
+
+
